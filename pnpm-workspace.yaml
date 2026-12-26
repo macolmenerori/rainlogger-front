@@ -3,6 +3,4 @@ allowBuilds:
   msw: true
 
 overrides:
-  'fast-uri': '4.2.3'
-  'body-parser': '2.4.0'
-  'qs': '6.17.0'
+  'es-toolkit': '1.54.0'
