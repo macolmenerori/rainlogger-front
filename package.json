@@ -9,7 +9,7 @@
   "engines": {
     "node": ">=24.0.0"
   },
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.31.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/macolmenerori/rainlogger-front.git"
@@ -73,7 +73,7 @@
     "dotenv": "^18.0.10",
     "i18next": "^27.2.13",
     "i18next-browser-languagedetector": "^8.3.1",
-    "isbot": "^5.2.3",
+    "isbot": "^5.2.6",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.93.0",
